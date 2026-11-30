@@ -2,9 +2,11 @@
 	@apply mobile-menu:w-auto flex w-full items-center gap-5;
 }
 
-html, body {
-	&:has(.menu-open[style]) {
-		@apply overflow-hidden
+/* The toggle only shows on small screens, and the menu closes when it hides. */
+html:has(.acf-block-navigation-toggle[aria-expanded='true']) {
+	&,
+	body {
+		@apply overflow-hidden;
 	}
 }
 

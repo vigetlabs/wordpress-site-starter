@@ -11,6 +11,7 @@ $allowed = [ // phpcs:ignore
 	'acf/navigation-toggle',
 	'acf/navigation-content',
 	'core/group',
+	'core/navigation',
 	'core/site-logo',
 	'core/search',
 ];
@@ -21,10 +22,11 @@ $inner   = [ // phpcs:ignore
 $attrs   = []; // phpcs:ignore
 
 if ( ! is_admin() ) {
-	$attrs['x-data']          = '{menuIsOpen : false}'; // phpcs:ignore
+	$attrs['x-data']          = 'navigationContainer'; // phpcs:ignore
 	$attrs['x-id']            = "['navigation-content']"; // phpcs:ignore
 	$attrs['x-trap.noreturn'] = 'menuIsOpen'; // phpcs:ignore
-	$attrs['@keydown.escape'] = 'menuIsOpen && $refs.menuToggle.focus(); menuIsOpen = false'; // phpcs:ignore
+	$attrs['@keydown.escape'] = 'closeMenu()'; // phpcs:ignore
+	$attrs['@mousedown']      = 'holdSubmenuFocus($event)'; // phpcs:ignore
 }
 
 ?>

@@ -16,7 +16,7 @@ if ( ! is_admin() ) {
 	$attrs['aria-expanded']  = 'false'; // phpcs:ignore
 	$attrs[':aria-expanded'] = 'menuIsOpen.toString()'; // phpcs:ignore
 	$attrs[':aria-controls'] = "\$id('navigation-content')"; // phpcs:ignore
-	$attrs['@click']         = 'menuIsOpen = !menuIsOpen; $el.focus()'; // phpcs:ignore
+	$attrs['@click']         = 'toggleMenu()'; // phpcs:ignore
 }
 
 ?>

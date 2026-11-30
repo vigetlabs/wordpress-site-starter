@@ -6,6 +6,7 @@
 	'acf/navigation-toggle',
 	'acf/navigation-content',
 	'core/group',
+	'core/navigation',
 	'core/site-logo',
 	'core/search',
 ] %}
@@ -17,10 +18,11 @@
 
 {% if function('is_admin') == false %}
 	{% set attrs = {
-		'x-data': '{menuIsOpen : false}',
+		'x-data': 'navigationContainer',
 		'x-id': "['navigation-content']",
-		'x-trap': 'menuIsOpen',
-		'@keydown.escape': 'menuIsOpen = false'
+		'x-trap.noreturn': 'menuIsOpen',
+		'@keydown.escape': 'closeMenu()',
+		'@mousedown': 'holdSubmenuFocus($event)'
 	} %}
 {% endif %}
 

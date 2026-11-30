@@ -9,10 +9,11 @@
 
 {% if not is_admin %}
 	{% set attrs = attrs|merge({
+		'x-ref': 'menuToggle',
 		'aria-expanded': 'false',
 		':aria-expanded': 'menuIsOpen.toString()',
 		':aria-controls': "$id('navigation-content')",
-		'@click': 'menuIsOpen = !menuIsOpen',
+		'@click': 'toggleMenu()',
 	}) %}
 {% endif %}
 
