@@ -1,0 +1,8 @@
+/* Block CSS also lands in main.css, so scope this to the editor. */
+.editor-styles-wrapper .acf-block-navigation-content {
+	position: static;
+	width: auto;
+	height: auto;
+	padding-top: 0;
+	display: flex;
+}

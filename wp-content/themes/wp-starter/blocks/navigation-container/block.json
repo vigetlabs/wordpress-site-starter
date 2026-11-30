@@ -8,7 +8,8 @@
   "keywords": [ "menu", "mobile", "group", "toggle" ],
   "supports": {
     "jsx": true,
-    "innerContainer": true,
+    "mode": false,
+    "innerContainer": false,
     "layout": {
       "default": {
         "type": "flex",
@@ -18,7 +19,6 @@
       "allowCustomContentAndWideSize": false
     }
   },
-  "editorStyle": "file:./editor.css",
   "acf": {
     "mode": "preview"
   }
