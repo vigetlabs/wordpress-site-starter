@@ -19,6 +19,7 @@ use VigetWP\Admin\CustomScripts;
 use VigetWP\Admin\LoginScreen;
 use VigetWP\Admin\Menu;
 use VigetWP\Admin\TinyMCE;
+use VigetWP\Features\ArchivePages;
 use VigetWP\Features\BodyClasses;
 use VigetWP\Features\DisableComments;
 use VigetWP\Features\Gravatar;
@@ -49,6 +50,14 @@ class Core {
 	 * @var ?Menu
 	 */
 	public ?Menu $admin_menu = null;
+
+	/**
+	 * Archive Pages. Themes read the current archive page with
+	 * vigetwp()->archive_pages->get_current_page().
+	 *
+	 * @var ?ArchivePages
+	 */
+	public ?ArchivePages $archive_pages = null;
 
 	/**
 	 * Constructor
@@ -154,6 +163,7 @@ class Core {
 	 */
 	private function init_modules(): void {
 		// Features
+		$this->archive_pages = new ArchivePages();
 		new BodyClasses();
 		new DisableComments();
 		new Gravatar();
