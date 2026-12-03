@@ -42,6 +42,8 @@ When in doubt, read an existing block (e.g. [`blocks/alert-banner/`](wp-content/
 
 When asked to scaffold something in the TODO list, ask the developer for guidance, look at any existing examples in the repo, and cite current WordPress / ACF documentation (see "Sourcing" below).
 
+**Post type archives:** when a custom post type needs an archive with editable content (a hero, intro copy, ACF fields), register it with `'public' => true` and `'has_archive' => true`, and don't build an `archive-{post-type}.html` template for that content. The `viget-wp` mu-plugin's Archive Pages feature lets editors assign a page to the archive in Settings → Reading. The page's blocks show on the archive, and a core Query Loop set to inherit lists the posts. See [`wp-content/mu-plugins/viget-wp/README.md`](wp-content/mu-plugins/viget-wp/README.md).
+
 ---
 
 ## Block generation

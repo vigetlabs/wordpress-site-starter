@@ -5,6 +5,7 @@ This plugin is a collection of custom functionality for WordPress sites. It is i
 ## Features
 
 * **`dd()` Debug Function**: A helper function to dump and (optionally) die.
+* **Archive Pages**: Assign a page to a custom post type's archive in Settings → Reading. The archive moves to the page's address and shows the page's blocks and ACF fields, while staying a real archive (main query, pagination, feeds, SEO). A core Query Loop set to inherit lists the archive's posts. The blog works the same way when its Posts page contains a Query Loop. Theme code can read the page with `vigetwp()->archive_pages->get_current_page()`; filters: `vigetwp_archive_pages_post_types`, `vigetwp_archive_pages_per_page`. A theme can override the template with `templates/archive-page.html`.
 * **Custom Scripts**: Add custom scripts to the WordPress Admin that will output in the `<head>` and `<body>`.
 * **Disable Comments**: Disable comments on all post types and any comment-related blocks.
 * **Gravatar support for `+` email addresses**: Allow Gravatar to work with email addresses that contain a `+` symbol.
