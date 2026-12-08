@@ -8,6 +8,7 @@ This plugin is a collection of custom functionality for WordPress sites. It is i
 * **Custom Scripts**: Add custom scripts to the WordPress Admin that will output in the `<head>` and `<body>`.
 * **Disable Comments**: Disable comments on all post types and any comment-related blocks.
 * **Gravatar support for `+` email addresses**: Allow Gravatar to work with email addresses that contain a `+` symbol.
+* **Remove Dimension-Named Image Sizes**: Remove core's `1536x1536` and `2048x2048` sizes. Register context-named sizes (e.g. `xlarge`) when a project needs them.
 * **ACF + Gravity Forms Integration**: Automatically populate fields named `gravity_form` with available forms.
 * **Disable User REST API**: Disable the REST API endpoints for users without proper permissions.
 * **SVG Skip Cropping Bug Fix**: Allow SVGs to be uploaded without being cropped.

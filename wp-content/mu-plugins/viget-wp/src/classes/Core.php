@@ -22,6 +22,7 @@ use VigetWP\Admin\TinyMCE;
 use VigetWP\Features\BodyClasses;
 use VigetWP\Features\DisableComments;
 use VigetWP\Features\Gravatar;
+use VigetWP\Features\ImageSizes;
 use VigetWP\Plugins\CreateBlockTheme;
 use VigetWP\Plugins\ACF\GravityForms;
 use VigetWP\Plugins\ACF\InstallNotice;
@@ -157,6 +158,7 @@ class Core {
 		new BodyClasses();
 		new DisableComments();
 		new Gravatar();
+		new ImageSizes();
 		new CustomScripts();
 
 		// Admin
