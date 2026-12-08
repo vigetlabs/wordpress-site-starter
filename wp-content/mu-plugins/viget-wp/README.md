@@ -8,6 +8,7 @@ This plugin is a collection of custom functionality for WordPress sites. It is i
 * **Custom Scripts**: Add custom scripts to the WordPress Admin that will output in the `<head>` and `<body>`.
 * **Disable Comments**: Disable comments on all post types and any comment-related blocks.
 * **Gravatar support for `+` email addresses**: Allow Gravatar to work with email addresses that contain a `+` symbol.
+* **Disable Random Content Redirects**: Turn off WordPress 7.2's `/random/` and `?random` redirects. Re-save permalinks on existing sites to clear the rewrite rules.
 * **ACF + Gravity Forms Integration**: Automatically populate fields named `gravity_form` with available forms.
 * **Disable User REST API**: Disable the REST API endpoints for users without proper permissions.
 * **SVG Skip Cropping Bug Fix**: Allow SVGs to be uploaded without being cropped.
