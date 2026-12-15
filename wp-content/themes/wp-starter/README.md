@@ -55,18 +55,18 @@ For structure you expect to change after launch, put it in `render.php` / Twig i
 
 ### Creating New Blocks
 
-Block scaffolding is driven by AI assistants. The repo ships an [`AGENTS.md`](../../../AGENTS.md) at the repo root that documents the file layout, naming conventions, render patterns (Timber/Twig + PHP fallback), accessibility expectations, and ACF field group format used by every block in this starter.
+Block scaffolding is driven by AI assistants. [`blocks/AGENTS.md`](blocks/AGENTS.md) documents the file layout, naming conventions, render patterns (Timber/Twig + PHP fallback) and ACF field group format used by every block in this starter. The repo root [`AGENTS.md`](../../../AGENTS.md) covers project-wide conventions, commands and accessibility.
 
-To create a new block, point your AI assistant at that guide and describe what you need — a ticket, a design, a data model, or even a casual "build a block for X" / "create a [name] block". Anything that reads `AGENTS.md` works.
+To create a new block, describe what you need to your AI assistant — a ticket, a design, a data model, or even a casual "build a block for X" / "create a [name] block". Anything that reads `AGENTS.md` works.
 
 The repo also commits a `viget-block-generator` skill that wraps the same instructions and triggers on its own, under `.claude/`, `.codex/`, `.cursor/` and `.github/`. That's separate from `ddev agent-skills-sync`, which fetches the [WordPress/agent-skills](https://github.com/WordPress/agent-skills) pack into those same directories and is gitignored — see [Agent Skills](../../../README.md#agent-skills).
 
 The assistant will:
 
 - Detect the active theme slug, text domain, namespace, and whether Twig is enabled.
-- Generate `block.json`, `template.json`, `style.css`, `render.php` (and `render.twig` when Twig is on), `block.php` if helpers are needed, and ACF field group JSON if fields are needed.
-- Output each file with its repo-relative path and a "Next steps" section for placement, ACF import, and any manual work.
-- Cite current WordPress / ACF / Timber / Alpine / WCAG documentation for anything not directly grounded in this repo's existing blocks.
+- Write `block.json`, `template.json` and `style.css`. Blocks that need PHP data also get `render.php` (and `render.twig` when Twig is on), `block.php` if helpers are needed, and ACF field group JSON if fields are needed.
+- Run the build and lint the PHP it wrote.
+- List any manual work left, and cite current WordPress / ACF / Timber / Alpine / WCAG documentation for anything not directly grounded in this repo's existing blocks.
 
 After the block is generated, set the block's icon in `block.json` — pick one of [WordPress's Dashicons](https://developer.wordpress.org/resource/dashicons/) or supply a custom SVG. Block styles and variations can be added in `block.json`'s `styles` and `variations` arrays — see [Block Styles](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-styles/) and [Block Variations](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-variations/).
 
