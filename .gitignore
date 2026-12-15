@@ -229,6 +229,9 @@ wp-config.php
 # Uploads
 /wp-content/uploads/
 
+# Update temp files
+/wp-content/upgrade/
+
 # All themes and plugins unless explicitly allowed
 /wp-content/themes/*
 /wp-content/plugins/*
