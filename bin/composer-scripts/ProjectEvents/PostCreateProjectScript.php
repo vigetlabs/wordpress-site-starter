@@ -749,6 +749,7 @@ class PostCreateProjectScript extends ComposerScript {
 			self::translatePath( '.gitattributes' ),
 			self::translatePath( 'AGENTS.md' ),
 			self::translatePath( 'bin/check-event-handlers.php' ),
+			$themeDir . '/blocks/AGENTS.md',
 			$themeDir . '/.phpcs.xml',
 			$themeDir . '/readme.txt',
 			$themeDir . '/README.md',
